@@ -15,7 +15,7 @@ Hearing Research (2026) DOI: [10.1016/j.heares.2026.109739](https://www.scienced
 
 2. F. Deloche, A. Sivaprakasam, M. Heinz, “Characterization of cochlear compressive nonlinearities
 with forward-masked compound action potentials”. 19th International Symposium on Hearing.
-Zenodo (2024). DOI: [10.5281/zenodo.6576993](doi.org/10.5281/zenodo.6576993)
+Zenodo (2024). DOI: [10.5281/zenodo.6576993](https://doi.org/10.5281/zenodo.12622698)
 
 3. S. Hauser, **A. Sivaprakasam**, H. Bharadwaj, M. Heinz, "Precision Diagnostics for Complex Sensorineural Hearing Loss," Mechanics of Hearing Workshop 2024 (MoH 2024), Ann Arbor, Michigan, USA. [Zenodo](https://doi.org/10.5281/zenodo.13334652)
 
